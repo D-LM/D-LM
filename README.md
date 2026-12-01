@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&text=Davide%20La%20Magna&height=200&section=header&fontColor=ffffff&fontSize=45&animation=fadeIn&desc=Software%20Developer%20-%20Computer%20Science%20Student&descAlignY=70&descSize=20" width="100%" alt="Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&text=Davide%20La%20Magna&height=200&section=header&fontColor=ffffff&fontSize=45&animation=fadeIn&desc=Full-Stack%20Developer%20-%20Computer%20Science%20Student&descAlignY=70&descSize=20" width="100%" alt="Banner" />
 </div>
 
 
 ### About Me
-- **Software Developer** at **Four Clicks srl** *(Sept 2024 – Present)* — building full-stack web applications with Angular, Quarkus, Django, and PostgreSQL.
+- **Full-Stack Developer** at **Four Clicks srl** *(Sept 2024 – Present)* — building full-stack web applications with Angular, Quarkus, Django, and PostgreSQL.
 - **B.Sc. Computer Science** student (3rd year) at **Università degli Studi di Salerno (UNISA)**.
 - Focused on **Application Security & Privacy Engineering** — planning to pursue an **M.Sc. in Cybersecurity (LM-66)**.
 - Currently learning **Rust**.
